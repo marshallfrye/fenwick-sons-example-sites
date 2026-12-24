@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fenwick &amp; Sons Barbers | Fades, beards and shaves in Greenville, SC (Graphical example)</title>
+<meta name="claude:search" content="A colorful multi-section example website for a made-up barbershop, with a photo hero, icon service cards, a swipeable photo gallery, hours and a contact band. Bold bottle green with barber-pole red and brass accents and a slab-serif headline. A sample of a mid-tier, image-rich small-business site.">
+<meta name="description" content="Three generations of barbers in Greenville, SC. Fades, beard work and hot-towel shaves, with walk-ins welcome six days a week.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230f4d38%22/%3E%3Crect x=%2211%22 y=%224%22 width=%2210%22 height=%2224%22 rx=%225%22 fill=%22white%22/%3E%3Cpath d=%22M11 12l10-5M11 19l10-5M11 26l10-5%22 stroke=%22%23d42a42%22 stroke-width=%222.5%22/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fenwick &amp; Sons Barbers">
+<meta property="og:title" content="Fenwick &amp; Sons Barbers, Greenville SC">
+<meta property="og:description" content="Three generations of barbers in Greenville, SC. Fades, beard work and hot-towel shaves, with walk-ins welcome six days a week.">
+<meta property="og:image" content="https://marshallfrye.github.io/fenwick-sons-example-sites/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fenwick &amp; Sons Barbers logo with a barber pole, Greenville, SC">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1511);--ink:light-dark(#14231d,#edf3ef);--mute:light-dark(#3f5249,#b6c6be);--g:#0f4d38;--g2:#0a3527;--red:#d42a42;--brass:#e7b84f;--card:light-dark(#f2f7f4,#14231c);--line:light-dark(#d3e1d9,#27392f);--redt:light-dark(#b81d35,#ff8a99)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Karla,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--g2);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between;padding-block:10px}
+.brand{display:flex;gap:10px;align-items:center;font-family:"Alfa Slab One",serif;font-size:21px;text-decoration:none}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:2px 20px;margin:0;padding:0}
+nav a{display:inline-block;padding:10px 2px;font-weight:700;text-decoration:none;border-bottom:3px solid transparent;transition:border-color .2s}
+nav a:hover{border-color:var(--brass)}
+.hero{background:var(--g);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;padding-block:56px 0}
+.hero h1{font-size:clamp(36px,6vw,58px)}
+.hero p{font-size:19px;max-width:30em;margin:18px 0 26px;color:#dceee5}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:56px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .15s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:var(--brass);color:#1d1606}.b2{border:2px solid #fff;color:#fff}
+.heroimg{width:100%;height:auto;display:block;aspect-ratio:7/5;object-fit:cover;border-radius:18px 18px 0 0}
+.stripe{height:14px;background:repeating-linear-gradient(-45deg,var(--red) 0 16px,#fff 16px 32px,#1f5fbf 32px 48px,#fff 48px 64px)}
+section{padding:72px 0}
+.lead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:32px}
+.lead h2{font-size:clamp(30px,4.5vw,42px);color:light-dark(var(--g),#8fe0bb)}
+.lead p{margin:0;max-width:30em;color:var(--mute)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.svc article{background:var(--card);border-radius:18px;padding:24px;transition:transform .2s}
+.svc article:hover{transform:translateY(-4px)}
+.svc svg{width:52px;height:52px;margin-bottom:12px}
+.svc h3{font-size:22px;margin-bottom:6px}
+.svc p{margin:0 0 10px;color:var(--mute)}
+.price{font-weight:700;font-size:20px;color:var(--redt)}
+.gal{background:var(--g2);color:#fff}
+.gal .lead h2{color:#fff}.gal .lead p{color:#cfe3d8}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,300px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.track figure{scroll-snap-align:start;margin:0;background:#16422f;border-radius:18px;overflow:hidden}
+.track img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
+.track figcaption{padding:12px 16px;font-weight:700}
+.arrows{display:flex;gap:10px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:2px solid #fff;background:transparent;color:#fff;font-size:20px;cursor:pointer;transition:background .2s}
+.arrows button:hover{background:#ffffff22}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.box{border:2px solid var(--line);border-radius:18px;padding:26px}
+.box h3{font-size:24px;margin-bottom:12px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:9px 0;border-bottom:1px solid var(--line);text-align:left}
+td{text-align:right;font-weight:700}th{font-weight:400}
+address{font-style:normal}
+address a{color:light-dark(var(--g),#8fe0bb);font-weight:700}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.rev{background:var(--card);border-radius:18px;padding:22px;margin:0}
+.rev blockquote{margin:8px 0 12px;font-size:18px}
+.rev figcaption{font-weight:700;color:var(--mute)}
+.tag{display:inline-block;background:var(--brass);color:#1d1606;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
+.map{border-radius:18px;overflow:hidden;border:2px solid var(--line);margin-top:24px;background:var(--card)}
+.map iframe{display:block;width:100%;height:340px;border:0}
+.map p{margin:0;padding:12px 16px;font-size:15px;color:var(--mute)}
+.map a{color:light-dark(var(--g),#8fe0bb);font-weight:700}
+.cta{background:var(--red);color:#fff;text-align:center;padding:56px 20px}
+.cta h2{font-size:clamp(28px,4vw,40px);margin-bottom:18px}
+footer{background:var(--g2);color:#cfe3d8;font-size:14px;padding:22px 0}footer a{color:#fff}
+.reveal{opacity:0;transform:translateY(18px);animation:up .5s ease-out forwards}
+.d1{animation-delay:.05s}.d2{animation-delay:.18s}.d3{animation-delay:.3s}.d4{animation-delay:.42s}
+@keyframes up{to{opacity:1;transform:none}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.btns{margin-bottom:8px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Fenwick and Sons Barbers, back to top">
+      <svg width="18" height="34" viewBox="0 0 18 34" aria-hidden="true"><rect x="1" y="1" width="16" height="32" rx="8" fill="#fff"/><path d="M2 10 16 4M2 18 16 12M2 26 16 20" stroke="#d42a42" stroke-width="3"/></svg>
+      Fenwick &amp; Sons
+    </a>
+    <nav aria-label="Main"><ul><li><a href="#services">Services</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Hours and visit</a></li></ul></nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1 class="reveal d1">Sharp cuts. Good talk. Since 1962.</h1>
+      <p class="reveal d2">Three generations of barbers on one Greenville corner. Fades, beard work and hot-towel shaves, with walk-ins welcome six days a week.</p>
+      <div class="btns reveal d3"><a class="btn b1" href="#visit">Plan your visit</a><a class="btn b2" href="#gallery">See our work</a></div>
+    </div>
+    <img class="reveal d4 heroimg" src="img/hero-chair.jpg" width="1400" height="1000" alt="Three black leather barber chairs in front of mirrors and a brick wall under warm lights">
+  </div>
+  <div class="stripe" aria-hidden="true"></div>
+</div>
+
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="lead"><h2 id="svc-h">What we do best</h2><p>Every service includes a hot-towel finish and a style check before you leave the chair.</p></div>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section id="gallery" class="gal" aria-labelledby="gal-h">
+  <div class="wrap">
+    <div class="lead"><h2 id="gal-h">Fresh from the chair</h2><div class="arrows"><button type="button" id="prev" aria-label="Previous styles">&larr;</button><button type="button" id="next" aria-label="Next styles">&rarr;</button></div></div>
+    <div class="track" id="track" tabindex="0" aria-label="Gallery of haircut styles, scrolls sideways"></div>
+  </div>
+</section>
+
+<section id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="lead"><h2 id="rev-h">What clients say</h2><p><span class="tag">Sample reviews</span> A real site shows the shop's own Google reviews here.</p></div>
+    <div class="revs"><figure class="rev"><div role="img" aria-label="5 out of 5 stars"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg></div><blockquote>Best fade I've had in Greenville, and they remembered how I like it.</blockquote><figcaption>Sample client A</figcaption></figure><figure class="rev"><div role="img" aria-label="5 out of 5 stars"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg></div><blockquote>In and out in 40 minutes with a cut and beard trim. Friendly crew.</blockquote><figcaption>Sample client B</figcaption></figure><figure class="rev"><div role="img" aria-label="5 out of 5 stars"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.8 5.8 6.2.9-4.5 4.4 1 6.2L10 15.4 4.5 18.3l1-6.2L1 7.7l6.2-.9z" fill="#e7b84f"/></svg></div><blockquote>My son actually asks to get his hair cut now.</blockquote><figcaption>Sample client C</figcaption></figure></div>
+  </div>
+</section>
+
+<section id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <div class="lead"><h2 id="visit-h">Come see us</h2><p>Free parking behind the shop. Card, cash and phone payments accepted.</p></div>
+    <div class="info">
+      <div class="box"><h3>Hours</h3>
+        <table><tbody>
+          <tr><th scope="row">Tuesday to Friday</th><td>9 AM to 7 PM</td></tr>
+          <tr><th scope="row">Saturday</th><td>8 AM to 4 PM</td></tr>
+          <tr><th scope="row">Sunday</th><td>10 AM to 2 PM</td></tr>
+          <tr><th scope="row">Monday</th><td>Closed</td></tr>
+        </tbody></table>
+      </div>
+      <div class="box"><h3>Find us</h3>
+        <address><p>100 Sample Street<br>Greenville, SC 29601</p>
+        <p>Phone: <a href="tel:+18645550142">(864) 555-0142</a></p></address>
+      </div>
+    </div>
+    <div class="map">
+      <iframe title="Map of Greenville, South Carolina" src="https://www.google.com/maps?q=Greenville,+SC&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <p>Sample map of Greenville. A real site points to the shop's own address. <a href="https://www.google.com/maps?q=Greenville,+SC">Open in Google Maps</a></p>
+    </div>
+  </div>
+</section>
+
+<div class="cta"><h2>Your next cut is a short walk away</h2><a class="btn b1" href="tel:+18645550142">Call (864) 555-0142</a></div>
+</main>
+<footer><div class="wrap">Example website, Graphical tier. Fenwick &amp; Sons is a made-up business; all details are sample content. Photos by <a href="https://unsplash.com/@onatecan?utm_source=fenwick_example&amp;utm_medium=referral">Nathon Oski</a>, <a href="https://unsplash.com/@seteph?utm_source=fenwick_example&amp;utm_medium=referral">Allef Vinicius</a>, <a href="https://unsplash.com/@natejohnston?utm_source=fenwick_example&amp;utm_medium=referral">Nate Johnston</a>, <a href="https://unsplash.com/@delfipan?utm_source=fenwick_example&amp;utm_medium=referral">delfina pan</a>, <a href="https://unsplash.com/@andreadonato?utm_source=fenwick_example&amp;utm_medium=referral">Andrea Donato</a> and <a href="https://unsplash.com/@xalo_mustafa?utm_source=fenwick_example&amp;utm_medium=referral">Mustafa Sheikhmouss</a> on <a href="https://unsplash.com/?utm_source=fenwick_example&amp;utm_medium=referral">Unsplash</a>.</div></footer>
+
+<script>
+{
+const ic={
+scissors:'<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="14" cy="38" r="7" fill="none" stroke="#d42a42" stroke-width="4"/><circle cx="38" cy="38" r="7" fill="none" stroke="#d42a42" stroke-width="4"/><path d="M19 33 40 6M33 33 12 6" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>',
+fade:'<svg viewBox="0 0 52 52" aria-hidden="true"><path d="M12 30c0-12 6-20 14-20s14 8 14 20" fill="none" stroke="currentColor" stroke-width="4"/><path d="M12 30h28v6c0 8-6 12-14 12s-14-4-14-12z" fill="#e7b84f"/><path d="M14 22h24" stroke="#d42a42" stroke-width="4"/></svg>',
+razor:'<svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="16" width="30" height="12" rx="3" fill="#d42a42"/><path d="M36 22h10l-4 22" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/></svg>',
+kid:'<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="18" r="10" fill="#e7b84f"/><path d="M10 48c2-10 8-16 16-16s14 6 16 16" fill="currentColor"/></svg>'};
+const svc=[['scissors','Classic cut','Scissor or clipper cut, shaped to how you wear it.','$25'],['fade','Skin fade','Clean blend from skin to length, finished with a line-up.','$30'],['razor','Hot-towel shave','Straight razor, warm lather and a cold-towel finish.','$35'],['kid','Kids’ cut','Patient chairs for 12 and under, with a lollipop.','$18']];
+document.getElementById('svc').innerHTML=svc.map(s=>`<article><span style="color:var(--ink)">${ic[s[0]]}</span><h3>${s[1]}</h3><p>${s[2]}</p><div class="price">${s[3]}</div></article>`).join('');
+const g=[['g-chair.jpg','A client leaning back in the chair for a beard trim','Beard trims'],['g-scissors.jpg','A barber cutting hair over a comb with scissors','Scissor work'],['g-style.jpg','A barber blow-drying a client\u2019s hair','Finish and style'],['g-tools.jpg','Clippers, scissors, a comb and grooming products on a board','Tools of the trade'],['g-room.jpg','Vintage barber chairs in a shop with framed pictures','Room to relax']];
+document.getElementById('track').innerHTML=g.map(x=>`<figure><img src="img/${x[0]}" width="700" height="560" loading="lazy" alt="${x[1]}"><figcaption>${x[2]}</figcaption></figure>`).join('');
+const t=document.getElementById('track');
+const step=d=>t.scrollBy({left:d*(t.firstElementChild.offsetWidth+18),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+t.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}});
+}
+</script>
+</body>
+</html>

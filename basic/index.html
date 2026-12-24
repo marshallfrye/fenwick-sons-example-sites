@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fenwick &amp; Sons Barbers | Classic cuts in Greenville, SC (Basic example)</title>
+<meta name="claude:search" content="A clean one-page example website for a made-up neighborhood barbershop. Visitors read about the shop, see a short price list, check opening hours and find contact details. Plain, readable layout in bottle green and white with a small barber-pole mark. A sample of a basic small-business site.">
+<meta name="description" content="Family barbershop in Greenville, SC for haircuts, skin fades, beard trims and hot-towel shaves. Walk-ins welcome six days a week.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%230f4d38%22/%3E%3Crect x=%2211%22 y=%224%22 width=%2210%22 height=%2224%22 rx=%225%22 fill=%22white%22/%3E%3Cpath d=%22M11 12l10-5M11 19l10-5M11 26l10-5%22 stroke=%22%23d42a42%22 stroke-width=%222.5%22/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fenwick &amp; Sons Barbers">
+<meta property="og:title" content="Fenwick &amp; Sons Barbers">
+<meta property="og:description" content="Family barbershop in Greenville, SC for haircuts, skin fades, beard trims and hot-towel shaves. Walk-ins welcome six days a week.">
+<meta property="og:image" content="https://marshallfrye.github.io/fenwick-sons-example-sites/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fenwick &amp; Sons Barbers logo with a barber pole, Greenville, SC">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a16);--ink:light-dark(#14231d,#eef3f0);--mute:light-dark(#44564e,#b4c4bc);--green:light-dark(#0f4d38,#7fd1ac);--band:light-dark(#eef5f1,#16261f);--line:light-dark(#d5e2db,#2a3d34);--red:light-dark(#b3172e,#ff8a99)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:var(--green);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 18px;margin:0;padding:0}
+nav a{display:inline-block;padding:10px 2px;color:var(--ink);font-weight:600;text-decoration:none}
+nav a:hover{color:var(--green);text-decoration:underline}
+.hero{background:var(--band);padding:64px 0 56px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 14px;font-weight:800;color:var(--green)}
+.hero p{font-size:19px;max-width:36em;margin:0 0 24px;color:var(--mute)}
+.btn{display:inline-block;background:var(--green);color:var(--bg);padding:12px 22px;border-radius:6px;font-weight:700;text-decoration:none;min-height:44px}
+.btn:hover{filter:brightness(1.1)}
+section{padding:48px 0;border-bottom:1px solid var(--line)}
+h2{font-size:28px;line-height:1.15;margin:0 0 16px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 48px}
+table{width:100%;border-collapse:collapse}
+td,th{padding:10px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+td:last-child{text-align:right;font-weight:600}
+th{font-weight:600}
+address{font-style:normal}
+footer{padding:28px 0 40px;color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Fenwick and Sons Barbers, back to top">
+      <svg width="18" height="34" viewBox="0 0 18 34" aria-hidden="true"><rect x="1" y="1" width="16" height="32" rx="8" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M2 10 16 4M2 18 16 12M2 26 16 20" stroke="#b3172e" stroke-width="3"/></svg>
+      Fenwick &amp; Sons
+    </a>
+    <nav aria-label="Main">
+      <ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#hours">Hours</a></li><li><a href="#contact">Contact</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Classic cuts in the heart of Greenville</h1>
+      <p>A family barbershop for fades, beard trims and hot-towel shaves. Walk-ins welcome six days a week.</p>
+      <a class="btn" href="#contact">Call or visit us</a>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap cols">
+      <div><h2 id="about-h">About the shop</h2></div>
+      <div>
+        <p>Fenwick &amp; Sons has cut hair in Greenville for three generations. We keep it simple: sharp tools, a clean chair and time to talk.</p>
+        <p>Kids, students and seniors get a discount every Tuesday.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <h2 id="services-h">Services and prices</h2>
+      <table>
+        <caption class="sr" style="position:absolute;left:-9999px">Services and prices</caption>
+        <tbody>
+          <tr><th scope="row">Classic haircut</th><td>$25</td></tr>
+          <tr><th scope="row">Skin fade</th><td>$30</td></tr>
+          <tr><th scope="row">Beard trim and line-up</th><td>$15</td></tr>
+          <tr><th scope="row">Hot-towel straight-razor shave</th><td>$35</td></tr>
+          <tr><th scope="row">Kids' cut (12 and under)</th><td>$18</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="hours" aria-labelledby="hours-h">
+    <div class="wrap cols">
+      <div><h2 id="hours-h">Hours</h2></div>
+      <table>
+        <tbody>
+          <tr><th scope="row">Tuesday to Friday</th><td>9 AM to 7 PM</td></tr>
+          <tr><th scope="row">Saturday</th><td>8 AM to 4 PM</td></tr>
+          <tr><th scope="row">Sunday</th><td>10 AM to 2 PM</td></tr>
+          <tr><th scope="row">Monday</th><td>Closed</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="wrap cols">
+      <div><h2 id="contact-h">Contact</h2></div>
+      <address>
+        <p><strong>Fenwick &amp; Sons Barbers</strong><br>100 Sample Street<br>Greenville, SC 29601</p>
+        <p>Phone: <a href="tel:+18645550142">(864) 555-0142</a></p>
+      </address>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">Example website, Basic tier. Fenwick &amp; Sons is a made-up business; all details are sample content.</div>
+</footer>
+</body>
+</html>
